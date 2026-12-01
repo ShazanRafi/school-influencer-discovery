@@ -1,0 +1,7 @@
+streamlit>=1.41,<2
+langchain>=1,<2
+langchain-core>=1.8.4,<2
+langgraph>=1,<2
+langchain-google-genai>=4,<5
+pydantic>=2.7.4,<3
+python-dotenv>=1,<2

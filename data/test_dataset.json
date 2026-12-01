@@ -1,0 +1,103 @@
+{
+  "source_mode": "synthetic_test",
+  "source_phrase": "K12 B2B Sales",
+  "source_description": "Synthetic pipeline fixture. No LinkedIn posts, real people, or profile links are included.",
+  "posts": [
+    {
+      "post_url": "https://example.com/test-posts/k12-sales-001",
+      "author": "TEST PUBLISHER A (synthetic; not a profile)",
+      "published_at": "2026-11-28",
+      "snippet": "Synthetic test post about evaluating school-network partnerships.",
+      "commenters": [
+        {
+          "display_name": "TEST CONTACT A (not a person)",
+          "profile_url": null,
+          "headline": "Synthetic scenario: independent school-network advisor",
+          "professional_context": "Test-only context describing advisory work with several K-12 schools.",
+          "test_person_id": "TEST-A"
+        },
+        {
+          "display_name": "TEST CONTACT B (not a person)",
+          "profile_url": null,
+          "headline": "Synthetic scenario: education software account executive",
+          "professional_context": "Test-only context describing enterprise sales to education organizations.",
+          "test_person_id": "TEST-B"
+        }
+      ]
+    },
+    {
+      "post_url": "https://example.com/test-posts/k12-sales-002",
+      "author": "TEST PUBLISHER B (synthetic; not a profile)",
+      "published_at": "2026-11-26",
+      "snippet": "Synthetic test post about school leadership and procurement.",
+      "commenters": [
+        {
+          "display_name": "TEST CONTACT A (not a person)",
+          "profile_url": null,
+          "headline": "Synthetic scenario: independent school-network advisor",
+          "professional_context": "Test-only context describing advisory work with several K-12 schools.",
+          "test_person_id": "TEST-A"
+        },
+        {
+          "display_name": "TEST CONTACT C (not a person)",
+          "profile_url": null,
+          "headline": "Synthetic scenario: former school principal",
+          "professional_context": "Test-only context describing school leadership and advice to school owners.",
+          "test_person_id": "TEST-C"
+        }
+      ]
+    },
+    {
+      "post_url": "https://example.com/test-posts/k12-sales-003",
+      "author": "TEST PUBLISHER C (synthetic; not a profile)",
+      "published_at": "2026-11-24",
+      "snippet": "Synthetic test post about building services for K-12 schools.",
+      "commenters": [
+        {
+          "display_name": "TEST CONTACT B (not a person)",
+          "profile_url": null,
+          "headline": "Synthetic scenario: education software account executive",
+          "professional_context": "Test-only context describing enterprise sales to education organizations.",
+          "test_person_id": "TEST-B"
+        },
+        {
+          "display_name": "TEST CONTACT D (not a person)",
+          "profile_url": null,
+          "headline": "Synthetic scenario: general technology consultant",
+          "professional_context": "Test-only context describing technology consulting without school-sector work.",
+          "test_person_id": "TEST-D"
+        }
+      ]
+    },
+    {
+      "post_url": "https://example.com/test-posts/k12-sales-004",
+      "author": "TEST PUBLISHER D (synthetic; not a profile)",
+      "published_at": "2026-11-21",
+      "snippet": "Synthetic test post about education entrepreneurship.",
+      "commenters": [
+        {
+          "display_name": "TEST CONTACT C (not a person)",
+          "profile_url": null,
+          "headline": "Synthetic scenario: former school principal",
+          "professional_context": "Test-only context describing school leadership and advice to school owners.",
+          "test_person_id": "TEST-C"
+        }
+      ]
+    },
+    {
+      "post_url": "https://example.com/test-posts/k12-sales-005",
+      "author": "TEST PUBLISHER E (synthetic; not a profile)",
+      "published_at": "2026-11-18",
+      "snippet": "Synthetic test post about selling services to schools.",
+      "commenters": [
+        {
+          "display_name": "TEST CONTACT A (not a person)",
+          "profile_url": null,
+          "headline": "Synthetic scenario: independent school-network advisor",
+          "professional_context": "Test-only context describing advisory work with several K-12 schools.",
+          "test_person_id": "TEST-A"
+        }
+      ]
+    }
+  ]
+}
